@@ -5032,10 +5032,10 @@
             "name": "createdGte",
             "required": false,
             "in": "query",
-            "description": "Filter requests created after this timestamp (Unix timestamp)",
+            "description": "Filter requests created after this timestamp (Unix timestamp in milliseconds). Defaults to the start of your plan's activity retention window; an earlier timestamp returns 402.",
             "schema": {
               "minimum": 0,
-              "example": 1640995200,
+              "example": 1640995200000,
               "type": "number"
             }
           },
@@ -38331,7 +38331,7 @@
     },
     "/v2/subscribers/{subscriberId}/tokens": {
       "post": {
-        "description": "Create a short-lived, Novu-signed login token for the subscriber identified by **subscriberId**.\n    Call it from your backend with your secret key, then pass the token to the browser, which exchanges it for an Inbox session.\n    Creating a token does not read or change the subscriber, so the subscriber does not need to exist yet.",
+        "description": "Create a short-lived, Novu-signed login token for the subscriber identified by **subscriberId**.\n    Call it from your backend with your secret key, then pass the token to the browser, which exchanges it for an Inbox session.\n    Creating a token does not read or change the subscriber, so the subscriber does not need to exist yet.\n    Set **topic** to create a topic grant instead: a token of at most 60 seconds that lets the subscriber's Inbox session subscribe to that topic.",
         "operationId": "SubscribersController_createSubscriberToken",
         "parameters": [
           {
@@ -38812,7 +38812,7 @@
             "secretKey": []
           }
         ],
-        "summary": "Create a subscriber login token",
+        "summary": "Create a subscriber token",
         "tags": [
           "Subscribers"
         ],
@@ -66401,7 +66401,7 @@
             "name": "connectionMode",
             "required": false,
             "in": "query",
-            "description": "Scope results relative to the subscriber. `subscriber` returns only the subscriber-owned connections, `shared` returns only shared (workspace-level) connections. Omit to return both.",
+            "description": "Filter by connection owner. `subscriber` returns only subscriber-owned connections (only that subscriber's when `subscriberId` is set). `shared` returns only shared (workspace-level) connections. When omitted, returns all connections, or only the subscriber's own when `subscriberId` is set.",
             "schema": {
               "example": "shared",
               "type": "string",
@@ -72368,6 +72368,19 @@
           "_userId"
         ]
       },
+      "SubscriberTokensSettingsDto": {
+        "type": "object",
+        "properties": {
+          "requiredAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "When the environment started requiring signed subscriber tokens"
+          }
+        },
+        "required": [
+          "requiredAt"
+        ]
+      },
       "EnvironmentResponseDto": {
         "type": "object",
         "properties": {
@@ -72417,6 +72430,14 @@
             "type": "string",
             "description": "URL-friendly slug for the environment",
             "example": "production"
+          },
+          "subscriberTokens": {
+            "description": "Present while the environment requires signed subscriber tokens",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/SubscriberTokensSettingsDto"
+              }
+            ]
           }
         },
         "required": [
@@ -75133,6 +75154,12 @@
             "type": "string",
             "description": "How the agent replies in shared rooms. \"mention_only\" requires an @mention in every shared room. \"auto_reply\" replies to unmentioned follow-ups in a nested Slack or Teams thread after the agent has joined. \"smart\" behaves like auto_reply while one person is talking to the agent in a thread, then requires an @mention there once someone else or another agent joins, or the incumbent @mentions another teammate. Create persists \"smart\". An omitted field on existing agents still means \"auto_reply\". DMs always reply without a mention. Optional on update (partial PATCH).",
             "default": "auto_reply"
+          },
+          "welcomeMessage": {
+            "type": "string",
+            "nullable": true,
+            "maxLength": 2000,
+            "description": "Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab, which Slack Marketplace review requires to respond). Markdown. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off."
           }
         }
       },
@@ -80923,7 +80950,7 @@
         "properties": {
           "token": {
             "type": "string",
-            "description": "Novu-signed login token for the subscriber. Exchange it in the browser for an Inbox session."
+            "description": "Novu-signed token for the subscriber. Exchange a login token in the browser for an Inbox session; send a topic grant with the subscribe request for its topic."
           },
           "expiresAt": {
             "type": "string",
@@ -81054,12 +81081,16 @@
               "channels:shared"
             ]
           },
+          "topic": {
+            "type": "string",
+            "description": "Topic key the subscriber may subscribe to. When set, the token is a topic grant instead of a login token: the browser sends it with its subscribe request for this topic, and it lasts at most 60 seconds. Cannot be combined with scope, subscriber, context.",
+            "example": "ticket:12345"
+          },
           "expiresIn": {
             "type": "integer",
             "minimum": 1,
             "maximum": 3600,
-            "default": 3600,
-            "description": "Token lifetime in seconds, from 1 to 3600.",
+            "description": "Token lifetime in seconds, from 1 to 3600 for a login token (default 3600), or from 1 to 60 for a topic grant (default 60).",
             "example": 600
           }
         }

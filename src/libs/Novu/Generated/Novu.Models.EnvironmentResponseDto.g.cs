@@ -76,6 +76,12 @@ namespace Novu
         public string? Slug { get; set; }
 
         /// <summary>
+        /// Present while the environment requires signed subscriber tokens
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("subscriberTokens")]
+        public global::Novu.SubscriberTokensSettingsDto? SubscriberTokens { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -115,6 +121,9 @@ namespace Novu
         /// URL-friendly slug for the environment<br/>
         /// Example: production
         /// </param>
+        /// <param name="subscriberTokens">
+        /// Present while the environment requires signed subscriber tokens
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -126,7 +135,8 @@ namespace Novu
             global::Novu.EnvironmentResponseDtoType? type,
             global::System.Collections.Generic.IList<global::Novu.ApiKeyDto>? apiKeys,
             string? parentId,
-            string? slug)
+            string? slug,
+            global::Novu.SubscriberTokensSettingsDto? subscriberTokens)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
@@ -136,6 +146,7 @@ namespace Novu
             this.ApiKeys = apiKeys;
             this.ParentId = parentId;
             this.Slug = slug;
+            this.SubscriberTokens = subscriberTokens;
         }
 
         /// <summary>

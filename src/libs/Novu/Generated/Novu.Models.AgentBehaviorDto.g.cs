@@ -46,6 +46,12 @@ namespace Novu
         public global::Novu.AgentBehaviorDtoReplyPolicy? ReplyPolicy { get; set; }
 
         /// <summary>
+        /// Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab, which Slack Marketplace review requires to respond). Markdown. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("welcomeMessage")]
+        public string? WelcomeMessage { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -73,6 +79,9 @@ namespace Novu
         /// How the agent replies in shared rooms. "mention_only" requires an @mention in every shared room. "auto_reply" replies to unmentioned follow-ups in a nested Slack or Teams thread after the agent has joined. "smart" behaves like auto_reply while one person is talking to the agent in a thread, then requires an @mention there once someone else or another agent joins, or the incumbent @mentions another teammate. Create persists "smart". An omitted field on existing agents still means "auto_reply". DMs always reply without a mention. Optional on update (partial PATCH).<br/>
         /// Default Value: auto_reply
         /// </param>
+        /// <param name="welcomeMessage">
+        /// Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab, which Slack Marketplace review requires to respond). Markdown. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -81,13 +90,15 @@ namespace Novu
             string? reactionOnResolved,
             global::Novu.AgentBehaviorDtoSubscriberAccess? subscriberAccess,
             object? accessRule,
-            global::Novu.AgentBehaviorDtoReplyPolicy? replyPolicy)
+            global::Novu.AgentBehaviorDtoReplyPolicy? replyPolicy,
+            string? welcomeMessage)
         {
             this.AcknowledgeOnReceived = acknowledgeOnReceived;
             this.ReactionOnResolved = reactionOnResolved;
             this.SubscriberAccess = subscriberAccess;
             this.AccessRule = accessRule;
             this.ReplyPolicy = replyPolicy;
+            this.WelcomeMessage = welcomeMessage;
         }
 
         /// <summary>

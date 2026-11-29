@@ -16,7 +16,7 @@ namespace Novu
         /// <param name="urlPattern"></param>
         /// <param name="transactionId"></param>
         /// <param name="createdGte">
-        /// Example: 1640995200
+        /// Example: 1640995200000L
         /// </param>
         /// <param name="source"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -44,7 +44,7 @@ namespace Novu
         /// <param name="urlPattern"></param>
         /// <param name="transactionId"></param>
         /// <param name="createdGte">
-        /// Example: 1640995200
+        /// Example: 1640995200000L
         /// </param>
         /// <param name="source"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
