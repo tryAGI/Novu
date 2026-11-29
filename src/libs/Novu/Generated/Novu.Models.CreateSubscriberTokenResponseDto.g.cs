@@ -9,7 +9,7 @@ namespace Novu
     public sealed partial class CreateSubscriberTokenResponseDto
     {
         /// <summary>
-        /// Novu-signed login token for the subscriber. Exchange it in the browser for an Inbox session.
+        /// Novu-signed token for the subscriber. Exchange a login token in the browser for an Inbox session; send a topic grant with the subscribe request for its topic.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("token")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -34,7 +34,7 @@ namespace Novu
         /// Initializes a new instance of the <see cref="CreateSubscriberTokenResponseDto" /> class.
         /// </summary>
         /// <param name="token">
-        /// Novu-signed login token for the subscriber. Exchange it in the browser for an Inbox session.
+        /// Novu-signed token for the subscriber. Exchange a login token in the browser for an Inbox session; send a topic grant with the subscribe request for its topic.
         /// </param>
         /// <param name="expiresAt">
         /// When the token expires, in ISO 8601.<br/>
