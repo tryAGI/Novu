@@ -9,6 +9,7 @@ namespace Novu
         /// Create a short-lived, Novu-signed login token for the subscriber identified by **subscriberId**.<br/>
         ///     Call it from your backend with your secret key, then pass the token to the browser, which exchanges it for an Inbox session.<br/>
         ///     Creating a token does not read or change the subscriber, so the subscriber does not need to exist yet.<br/>
+        ///     It stores the token's **context** the way a trigger does: a missing context is created, and a context sent with **data** has its data replaced.<br/>
         ///     Set **topic** to create a topic grant instead: a token of at most 60 seconds that lets the subscriber's Inbox session subscribe to that topic.
         /// </summary>
         /// <param name="subscriberId"></param>
@@ -27,6 +28,7 @@ namespace Novu
         /// Create a short-lived, Novu-signed login token for the subscriber identified by **subscriberId**.<br/>
         ///     Call it from your backend with your secret key, then pass the token to the browser, which exchanges it for an Inbox session.<br/>
         ///     Creating a token does not read or change the subscriber, so the subscriber does not need to exist yet.<br/>
+        ///     It stores the token's **context** the way a trigger does: a missing context is created, and a context sent with **data** has its data replaced.<br/>
         ///     Set **topic** to create a topic grant instead: a token of at most 60 seconds that lets the subscriber's Inbox session subscribe to that topic.
         /// </summary>
         /// <param name="subscriberId"></param>
@@ -45,6 +47,7 @@ namespace Novu
         /// Create a short-lived, Novu-signed login token for the subscriber identified by **subscriberId**.<br/>
         ///     Call it from your backend with your secret key, then pass the token to the browser, which exchanges it for an Inbox session.<br/>
         ///     Creating a token does not read or change the subscriber, so the subscriber does not need to exist yet.<br/>
+        ///     It stores the token's **context** the way a trigger does: a missing context is created, and a context sent with **data** has its data replaced.<br/>
         ///     Set **topic** to create a topic grant instead: a token of at most 60 seconds that lets the subscriber's Inbox session subscribe to that topic.
         /// </summary>
         /// <param name="subscriberId"></param>
