@@ -50,6 +50,12 @@ namespace Novu
         public object? ConnectedAt { get; set; }
 
         /// <summary>
+        /// Platform events forwarded to the agent bridge. Absent when none are configured.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("platformEvents")]
+        public global::Novu.AgentIntegrationResponsePlatformEventsDto? PlatformEvents { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("createdAt")]
@@ -96,6 +102,9 @@ namespace Novu
         /// <param name="connectedAt">
         /// Set when the agent–integration link received its first inbound webhook delivery.
         /// </param>
+        /// <param name="platformEvents">
+        /// Platform events forwarded to the agent bridge. Absent when none are configured.
+        /// </param>
         /// <param name="exceedsPlanLimit">
         /// Cloud only. `true` when this channel type (provider) falls outside the organization plan active-channel limit (by connection order). Active channels are counted per channel type, so multiple integrations of the same provider (e.g. several Slack workspaces) count as a single active channel. Over-limit channels keep their configuration but the agent will not respond on them until the plan is upgraded or older channel types are disconnected.
         /// </param>
@@ -114,6 +123,7 @@ namespace Novu
             string createdAt,
             string updatedAt,
             object? connectedAt,
+            global::Novu.AgentIntegrationResponsePlatformEventsDto? platformEvents,
             bool? exceedsPlanLimit,
             bool? hasChannelEndpoints)
         {
@@ -123,6 +133,7 @@ namespace Novu
             this.EnvironmentId = environmentId ?? throw new global::System.ArgumentNullException(nameof(environmentId));
             this.OrganizationId = organizationId ?? throw new global::System.ArgumentNullException(nameof(organizationId));
             this.ConnectedAt = connectedAt;
+            this.PlatformEvents = platformEvents;
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
             this.UpdatedAt = updatedAt ?? throw new global::System.ArgumentNullException(nameof(updatedAt));
             this.ExceedsPlanLimit = exceedsPlanLimit;

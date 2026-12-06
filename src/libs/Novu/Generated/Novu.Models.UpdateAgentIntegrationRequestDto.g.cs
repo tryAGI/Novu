@@ -12,8 +12,13 @@ namespace Novu
         /// The integration identifier this link should point to (not the internal document _id).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("integrationIdentifier")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string IntegrationIdentifier { get; set; }
+        public string? IntegrationIdentifier { get; set; }
+
+        /// <summary>
+        /// Platform events Novu does not handle that are forwarded to the agent bridge. Available for agents connected through your own app.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("platformEvents")]
+        public global::Novu.AgentIntegrationPlatformEventsDto? PlatformEvents { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -27,13 +32,18 @@ namespace Novu
         /// <param name="integrationIdentifier">
         /// The integration identifier this link should point to (not the internal document _id).
         /// </param>
+        /// <param name="platformEvents">
+        /// Platform events Novu does not handle that are forwarded to the agent bridge. Available for agents connected through your own app.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateAgentIntegrationRequestDto(
-            string integrationIdentifier)
+            string? integrationIdentifier,
+            global::Novu.AgentIntegrationPlatformEventsDto? platformEvents)
         {
-            this.IntegrationIdentifier = integrationIdentifier ?? throw new global::System.ArgumentNullException(nameof(integrationIdentifier));
+            this.IntegrationIdentifier = integrationIdentifier;
+            this.PlatformEvents = platformEvents;
         }
 
         /// <summary>
