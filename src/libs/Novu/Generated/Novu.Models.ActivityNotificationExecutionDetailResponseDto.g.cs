@@ -58,7 +58,7 @@ namespace Novu
         public global::Novu.ProvidersIdEnum? ProviderId { get; set; }
 
         /// <summary>
-        /// Raw data of the execution
+        /// Raw data of the execution. Left out for API key and OAuth requests, since it can hold provider credentials.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("raw")]
         public string? Raw { get; set; }
@@ -105,7 +105,7 @@ namespace Novu
         /// Provider ID of the execution
         /// </param>
         /// <param name="raw">
-        /// Raw data of the execution
+        /// Raw data of the execution. Left out for API key and OAuth requests, since it can hold provider credentials.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
