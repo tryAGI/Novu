@@ -58,7 +58,7 @@ namespace Novu
 
         /// <summary>
         /// Publish resources to target environment<br/>
-        /// Publishes all workflows and resources from the development environment to the target environment. Optionally specify specific resources to publish or use dryRun mode to preview changes.
+        /// Publishes all workflows and resources from the development environment to the target environment. Optionally specify specific resources to publish or use dryRun mode to preview changes. When authenticating with an API key, use the secret key of the target environment: an API key can only publish to its own environment, and only from the Development environment.
         /// </summary>
         /// <param name="targetEnvironmentId">
         /// Example: 6615943e7ace93b0540ae377
@@ -86,7 +86,7 @@ namespace Novu
         }
         /// <summary>
         /// Publish resources to target environment<br/>
-        /// Publishes all workflows and resources from the development environment to the target environment. Optionally specify specific resources to publish or use dryRun mode to preview changes.
+        /// Publishes all workflows and resources from the development environment to the target environment. Optionally specify specific resources to publish or use dryRun mode to preview changes. When authenticating with an API key, use the secret key of the target environment: an API key can only publish to its own environment, and only from the Development environment.
         /// </summary>
         /// <param name="targetEnvironmentId">
         /// Example: 6615943e7ace93b0540ae377
@@ -929,7 +929,7 @@ namespace Novu
         }
         /// <summary>
         /// Publish resources to target environment<br/>
-        /// Publishes all workflows and resources from the development environment to the target environment. Optionally specify specific resources to publish or use dryRun mode to preview changes.
+        /// Publishes all workflows and resources from the development environment to the target environment. Optionally specify specific resources to publish or use dryRun mode to preview changes. When authenticating with an API key, use the secret key of the target environment: an API key can only publish to its own environment, and only from the Development environment.
         /// </summary>
         /// <param name="targetEnvironmentId">
         /// Example: 6615943e7ace93b0540ae377
