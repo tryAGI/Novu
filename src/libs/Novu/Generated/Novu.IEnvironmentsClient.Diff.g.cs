@@ -6,7 +6,7 @@ namespace Novu
     {
         /// <summary>
         /// Compare resources between environments<br/>
-        /// Compares workflows and other resources between the development and target environments, returning detailed diff information including additions, modifications, and deletions.
+        /// Compares workflows and other resources between the development and target environments, returning detailed diff information including additions, modifications, and deletions. When authenticating with an API key, use the secret key of the target environment.
         /// </summary>
         /// <param name="targetEnvironmentId">
         /// Example: 6615943e7ace93b0540ae377
@@ -23,7 +23,7 @@ namespace Novu
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Compare resources between environments<br/>
-        /// Compares workflows and other resources between the development and target environments, returning detailed diff information including additions, modifications, and deletions.
+        /// Compares workflows and other resources between the development and target environments, returning detailed diff information including additions, modifications, and deletions. When authenticating with an API key, use the secret key of the target environment.
         /// </summary>
         /// <param name="targetEnvironmentId">
         /// Example: 6615943e7ace93b0540ae377
@@ -40,7 +40,7 @@ namespace Novu
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Compare resources between environments<br/>
-        /// Compares workflows and other resources between the development and target environments, returning detailed diff information including additions, modifications, and deletions.
+        /// Compares workflows and other resources between the development and target environments, returning detailed diff information including additions, modifications, and deletions. When authenticating with an API key, use the secret key of the target environment.
         /// </summary>
         /// <param name="targetEnvironmentId">
         /// Example: 6615943e7ace93b0540ae377
