@@ -4,16 +4,16 @@
 namespace Novu
 {
     /// <summary>
-    /// Origin of the request: 'http' for API triggers or 'inbound_email' for inbound mail
+    /// Origin of the request: 'http' for API requests or 'inbound_email' for inbound mail
     /// </summary>
     public enum RequestLogResponseDtoSource
     {
         /// <summary>
-        /// 'http' for API triggers or 'inbound_email' for inbound mail
+        /// 'http' for API requests or 'inbound_email' for inbound mail
         /// </summary>
         Http,
         /// <summary>
-        /// 'http' for API triggers or 'inbound_email' for inbound mail
+        /// 'http' for API requests or 'inbound_email' for inbound mail
         /// </summary>
         InboundEmail,
     }

@@ -3650,591 +3650,595 @@ namespace Novu
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ActivityControllerGetLogsSource? Type903 { get; set; }
+        public global::Novu.ActivityControllerGetLogsMethod? Type903 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.ActivityControllerGetWorkflowRunsStatuse>? Type904 { get; set; }
+        public global::Novu.ActivityControllerGetLogsSource? Type904 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ActivityControllerGetWorkflowRunsStatuse? Type905 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.ActivityControllerGetWorkflowRunsStatuse>? Type905 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.ActivityControllerGetWorkflowRunsSeverityItem>? Type906 { get; set; }
+        public global::Novu.ActivityControllerGetWorkflowRunsStatuse? Type906 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ActivityControllerGetWorkflowRunsSeverityItem? Type907 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.ActivityControllerGetWorkflowRunsSeverityItem>? Type907 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentsControllerListAgentsOrderDirection? Type908 { get; set; }
+        public global::Novu.ActivityControllerGetWorkflowRunsSeverityItem? Type908 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentIntegrationsControllerListAgentIntegrationsOrderDirection? Type909 { get; set; }
+        public global::Novu.AgentsControllerListAgentsOrderDirection? Type909 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerListDomainsOrderDirection? Type910 { get; set; }
+        public global::Novu.AgentIntegrationsControllerListAgentIntegrationsOrderDirection? Type910 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerListDomainRoutesOrderDirection? Type911 { get; set; }
+        public global::Novu.DomainsControllerListDomainsOrderDirection? Type911 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ContextsControllerListContextsOrderDirection? Type912 { get; set; }
+        public global::Novu.DomainsControllerListDomainRoutesOrderDirection? Type912 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerMarkActionAsSeenType? Type913 { get; set; }
+        public global::Novu.ContextsControllerListContextsOrderDirection? Type913 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerSearchSubscribersOrderDirection? Type914 { get; set; }
+        public global::Novu.SubscribersV1ControllerMarkActionAsSeenType? Type914 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerGetSubscriberPreferencesCriticality? Type915 { get; set; }
+        public global::Novu.SubscribersControllerSearchSubscribersOrderDirection? Type915 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerListSubscriberTopicsOrderDirection? Type916 { get; set; }
+        public global::Novu.SubscribersControllerGetSubscriberPreferencesCriticality? Type916 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.SubscribersControllerGetSubscriberNotificationsSeverityItem>? Type917 { get; set; }
+        public global::Novu.SubscribersControllerListSubscriberTopicsOrderDirection? Type917 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerGetSubscriberNotificationsSeverityItem? Type918 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.SubscribersControllerGetSubscriberNotificationsSeverityItem>? Type918 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerCompleteNotificationActionActionType? Type919 { get; set; }
+        public global::Novu.SubscribersControllerGetSubscriberNotificationsSeverityItem? Type919 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerRevertNotificationActionActionType? Type920 { get; set; }
+        public global::Novu.SubscribersControllerCompleteNotificationActionActionType? Type920 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.MessagesControllerDeleteMessagesByTransactionIdChannel? Type921 { get; set; }
+        public global::Novu.SubscribersControllerRevertNotificationActionActionType? Type921 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerListTopicsOrderDirection? Type922 { get; set; }
+        public global::Novu.MessagesControllerDeleteMessagesByTransactionIdChannel? Type922 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerListTopicSubscriptionsOrderDirection? Type923 { get; set; }
+        public global::Novu.TopicsControllerListTopicsOrderDirection? Type923 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.WorkflowStatusEnum>? Type924 { get; set; }
+        public global::Novu.TopicsControllerListTopicSubscriptionsOrderDirection? Type924 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerListChannelConnectionsOrderDirection? Type925 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.WorkflowStatusEnum>? Type925 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerListChannelConnectionsConnectionMode? Type926 { get; set; }
+        public global::Novu.ChannelConnectionsControllerListChannelConnectionsOrderDirection? Type926 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerListChannelConnectionsChannel? Type927 { get; set; }
+        public global::Novu.ChannelConnectionsControllerListChannelConnectionsConnectionMode? Type927 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelEndpointsControllerListChannelEndpointsOrderDirection? Type928 { get; set; }
+        public global::Novu.ChannelConnectionsControllerListChannelConnectionsChannel? Type928 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelEndpointsControllerListChannelEndpointsChannel? Type929 { get; set; }
+        public global::Novu.ChannelEndpointsControllerListChannelEndpointsOrderDirection? Type929 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TranslationControllerGetTranslationGroupEndpointResourceType? Type930 { get; set; }
+        public global::Novu.ChannelEndpointsControllerListChannelEndpointsChannel? Type930 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TranslationControllerGetSingleTranslationResourceType? Type931 { get; set; }
+        public global::Novu.TranslationControllerGetTranslationGroupEndpointResourceType? Type931 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TranslationControllerDeleteTranslationEndpointResourceType? Type932 { get; set; }
+        public global::Novu.TranslationControllerGetSingleTranslationResourceType? Type932 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TranslationControllerDeleteTranslationGroupEndpointResourceType? Type933 { get; set; }
+        public global::Novu.TranslationControllerDeleteTranslationEndpointResourceType? Type933 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentsControllerV1CreateEnvironmentResponse? Type934 { get; set; }
+        public global::Novu.TranslationControllerDeleteTranslationGroupEndpointResourceType? Type934 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentsControllerV1ListMyEnvironmentsResponse? Type935 { get; set; }
+        public global::Novu.EnvironmentsControllerV1CreateEnvironmentResponse? Type935 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.EnvironmentResponseDto>? Type936 { get; set; }
+        public global::Novu.EnvironmentsControllerV1ListMyEnvironmentsResponse? Type936 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentsControllerV1UpdateMyEnvironmentResponse? Type937 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.EnvironmentResponseDto>? Type937 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EventsControllerTriggerResponse? Type938 { get; set; }
+        public global::Novu.EnvironmentsControllerV1UpdateMyEnvironmentResponse? Type938 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EventsControllerTriggerBulkResponse? Type939 { get; set; }
+        public global::Novu.EventsControllerTriggerResponse? Type939 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.TriggerEventResponseDto>? Type940 { get; set; }
+        public global::Novu.EventsControllerTriggerBulkResponse? Type940 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EventsControllerBroadcastEventToAllResponse? Type941 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.TriggerEventResponseDto>? Type941 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.NotificationsControllerGetNotificationResponse? Type942 { get; set; }
+        public global::Novu.EventsControllerBroadcastEventToAllResponse? Type942 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ActivityControllerGetRequestTracesResponse? Type943 { get; set; }
+        public global::Novu.NotificationsControllerGetNotificationResponse? Type943 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ActivityControllerGetWorkflowRunResponse? Type944 { get; set; }
+        public global::Novu.ActivityControllerGetRequestTracesResponse? Type944 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentsControllerCreateAgentResponse? Type945 { get; set; }
+        public global::Novu.ActivityControllerGetWorkflowRunResponse? Type945 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentsControllerListAgentsResponse? Type946 { get; set; }
+        public global::Novu.AgentsControllerCreateAgentResponse? Type946 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentsControllerUpdateAgentBridgeResponse? Type947 { get; set; }
+        public global::Novu.AgentsControllerListAgentsResponse? Type947 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentsControllerGetAgentResponse? Type948 { get; set; }
+        public global::Novu.AgentsControllerUpdateAgentBridgeResponse? Type948 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentsControllerUpdateAgentResponse? Type949 { get; set; }
+        public global::Novu.AgentsControllerGetAgentResponse? Type949 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentIntegrationsControllerAddAgentIntegrationResponse? Type950 { get; set; }
+        public global::Novu.AgentsControllerUpdateAgentResponse? Type950 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentIntegrationsControllerListAgentIntegrationsResponse? Type951 { get; set; }
+        public global::Novu.AgentIntegrationsControllerAddAgentIntegrationResponse? Type951 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentIntegrationsControllerUpdateAgentIntegrationResponse? Type952 { get; set; }
+        public global::Novu.AgentIntegrationsControllerListAgentIntegrationsResponse? Type952 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.PlatformApiControllerCallPlatformApiResponse? Type953 { get; set; }
+        public global::Novu.AgentIntegrationsControllerUpdateAgentIntegrationResponse? Type953 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.AgentReplyControllerHandleAgentReplyHandlerResponse? Type954 { get; set; }
+        public global::Novu.PlatformApiControllerCallPlatformApiResponse? Type954 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerListDomainsResponse? Type955 { get; set; }
+        public global::Novu.AgentReplyControllerHandleAgentReplyHandlerResponse? Type955 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerCreateDomainResponse? Type956 { get; set; }
+        public global::Novu.DomainsControllerListDomainsResponse? Type956 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerGetDomainResponse? Type957 { get; set; }
+        public global::Novu.DomainsControllerCreateDomainResponse? Type957 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerUpdateDomainResponse? Type958 { get; set; }
+        public global::Novu.DomainsControllerGetDomainResponse? Type958 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerVerifyDomainResponse? Type959 { get; set; }
+        public global::Novu.DomainsControllerUpdateDomainResponse? Type959 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerDiagnoseDomainResponse? Type960 { get; set; }
+        public global::Novu.DomainsControllerVerifyDomainResponse? Type960 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerListDomainRoutesResponse? Type961 { get; set; }
+        public global::Novu.DomainsControllerDiagnoseDomainResponse? Type961 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerCreateDomainRouteResponse? Type962 { get; set; }
+        public global::Novu.DomainsControllerListDomainRoutesResponse? Type962 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerGetDomainRouteResponse? Type963 { get; set; }
+        public global::Novu.DomainsControllerCreateDomainRouteResponse? Type963 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerUpdateDomainRouteResponse? Type964 { get; set; }
+        public global::Novu.DomainsControllerGetDomainRouteResponse? Type964 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerTestDomainRouteResponse? Type965 { get; set; }
+        public global::Novu.DomainsControllerUpdateDomainRouteResponse? Type965 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerGetDomainAutoConfigureResponse? Type966 { get; set; }
+        public global::Novu.DomainsControllerTestDomainRouteResponse? Type966 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.DomainsControllerStartDomainAutoConfigureResponse? Type967 { get; set; }
+        public global::Novu.DomainsControllerGetDomainAutoConfigureResponse? Type967 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.IntegrationResponseDto>? Type968 { get; set; }
+        public global::Novu.DomainsControllerStartDomainAutoConfigureResponse? Type968 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerCreateIntegrationResponse? Type969 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.IntegrationResponseDto>? Type969 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerUpdateIntegrationByIdResponse? Type970 { get; set; }
+        public global::Novu.IntegrationsControllerCreateIntegrationResponse? Type970 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerRemoveIntegrationResponse? Type971 { get; set; }
+        public global::Novu.IntegrationsControllerUpdateIntegrationByIdResponse? Type971 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerAutoConfigureIntegrationResponse? Type972 { get; set; }
+        public global::Novu.IntegrationsControllerRemoveIntegrationResponse? Type972 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerSetIntegrationAsPrimaryResponse? Type973 { get; set; }
+        public global::Novu.IntegrationsControllerAutoConfigureIntegrationResponse? Type973 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerGetChatOAuthUrlResponse? Type974 { get; set; }
+        public global::Novu.IntegrationsControllerSetIntegrationAsPrimaryResponse? Type974 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerGenerateConnectOAuthUrlResponse? Type975 { get; set; }
+        public global::Novu.IntegrationsControllerGetChatOAuthUrlResponse? Type975 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerGenerateLinkUserOAuthUrlResponse? Type976 { get; set; }
+        public global::Novu.IntegrationsControllerGenerateConnectOAuthUrlResponse? Type976 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerLinkChannelEndpointResponse? Type977 { get; set; }
+        public global::Novu.IntegrationsControllerGenerateLinkUserOAuthUrlResponse? Type977 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerConfigureIntegrationWebhookResponse? Type978 { get; set; }
+        public global::Novu.IntegrationsControllerLinkChannelEndpointResponse? Type978 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.IntegrationsControllerCreateIntegrationMobileLinkResponse? Type979 { get; set; }
+        public global::Novu.IntegrationsControllerConfigureIntegrationWebhookResponse? Type979 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ContextsControllerCreateContextResponse? Type980 { get; set; }
+        public global::Novu.IntegrationsControllerCreateIntegrationMobileLinkResponse? Type980 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ContextsControllerListContextsResponse? Type981 { get; set; }
+        public global::Novu.ContextsControllerCreateContextResponse? Type981 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ContextsControllerUpdateContextResponse? Type982 { get; set; }
+        public global::Novu.ContextsControllerListContextsResponse? Type982 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ContextsControllerGetContextResponse? Type983 { get; set; }
+        public global::Novu.ContextsControllerUpdateContextResponse? Type983 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerBulkCreateSubscribersResponse? Type984 { get; set; }
+        public global::Novu.ContextsControllerGetContextResponse? Type984 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerUpdateSubscriberChannelResponse? Type985 { get; set; }
+        public global::Novu.SubscribersV1ControllerBulkCreateSubscribersResponse? Type985 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerModifySubscriberChannelResponse? Type986 { get; set; }
+        public global::Novu.SubscribersV1ControllerUpdateSubscriberChannelResponse? Type986 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerUpdateSubscriberOnlineFlagResponse? Type987 { get; set; }
+        public global::Novu.SubscribersV1ControllerModifySubscriberChannelResponse? Type987 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerGetNotificationsFeedResponse? Type988 { get; set; }
+        public global::Novu.SubscribersV1ControllerUpdateSubscriberOnlineFlagResponse? Type988 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerGetUnseenCountResponse? Type989 { get; set; }
+        public global::Novu.SubscribersV1ControllerGetNotificationsFeedResponse? Type989 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerMarkMessagesAsResponse? Type990 { get; set; }
+        public global::Novu.SubscribersV1ControllerGetUnseenCountResponse? Type990 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersV1ControllerMarkActionAsSeenResponse? Type991 { get; set; }
+        public global::Novu.SubscribersV1ControllerMarkMessagesAsResponse? Type991 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerSearchSubscribersResponse? Type992 { get; set; }
+        public global::Novu.SubscribersV1ControllerMarkActionAsSeenResponse? Type992 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerCreateSubscriberResponse? Type993 { get; set; }
+        public global::Novu.SubscribersControllerSearchSubscribersResponse? Type993 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerGetSubscriberResponse? Type994 { get; set; }
+        public global::Novu.SubscribersControllerCreateSubscriberResponse? Type994 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerPatchSubscriberResponse? Type995 { get; set; }
+        public global::Novu.SubscribersControllerGetSubscriberResponse? Type995 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerRemoveSubscriberResponse? Type996 { get; set; }
+        public global::Novu.SubscribersControllerPatchSubscriberResponse? Type996 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerGetSubscriberPreferencesResponse? Type997 { get; set; }
+        public global::Novu.SubscribersControllerRemoveSubscriberResponse? Type997 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerUpdateSubscriberPreferencesResponse? Type998 { get; set; }
+        public global::Novu.SubscribersControllerGetSubscriberPreferencesResponse? Type998 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerBulkUpdateSubscriberPreferencesResponse? Type999 { get; set; }
+        public global::Novu.SubscribersControllerUpdateSubscriberPreferencesResponse? Type999 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.GetPreferencesResponseDto>? Type1000 { get; set; }
+        public global::Novu.SubscribersControllerBulkUpdateSubscriberPreferencesResponse? Type1000 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerListSubscriberTopicsResponse? Type1001 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.GetPreferencesResponseDto>? Type1001 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerCreateSubscriberTokenResponse? Type1002 { get; set; }
+        public global::Novu.SubscribersControllerListSubscriberTopicsResponse? Type1002 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerGetSubscriberNotificationsResponse? Type1003 { get; set; }
+        public global::Novu.SubscribersControllerCreateSubscriberTokenResponse? Type1003 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.SubscribersControllerGetSubscriberNotificationsCountResponse? Type1004 { get; set; }
+        public global::Novu.SubscribersControllerGetSubscriberNotificationsResponse? Type1004 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.GetSubscriberNotificationsCountResponseDto>? Type1005 { get; set; }
+        public global::Novu.SubscribersControllerGetSubscriberNotificationsCountResponse? Type1005 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerCreateResponse? Type1006 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.GetSubscriberNotificationsCountResponseDto>? Type1006 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerListResponse? Type1007 { get; set; }
+        public global::Novu.LayoutsControllerCreateResponse? Type1007 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerUpdateResponse? Type1008 { get; set; }
+        public global::Novu.LayoutsControllerListResponse? Type1008 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerGetResponse? Type1009 { get; set; }
+        public global::Novu.LayoutsControllerUpdateResponse? Type1009 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerDuplicateResponse? Type1010 { get; set; }
+        public global::Novu.LayoutsControllerGetResponse? Type1010 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerGeneratePreviewResponse? Type1011 { get; set; }
+        public global::Novu.LayoutsControllerDuplicateResponse? Type1011 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.LayoutsControllerGetUsageResponse? Type1012 { get; set; }
+        public global::Novu.LayoutsControllerGeneratePreviewResponse? Type1012 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.MessagesControllerDeleteMessageResponse? Type1013 { get; set; }
+        public global::Novu.LayoutsControllerGetUsageResponse? Type1013 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerListTopicsResponse? Type1014 { get; set; }
+        public global::Novu.MessagesControllerDeleteMessageResponse? Type1014 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerUpsertTopicResponse? Type1015 { get; set; }
+        public global::Novu.TopicsControllerListTopicsResponse? Type1015 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerGetTopicResponse? Type1016 { get; set; }
+        public global::Novu.TopicsControllerUpsertTopicResponse? Type1016 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerUpdateTopicResponse? Type1017 { get; set; }
+        public global::Novu.TopicsControllerGetTopicResponse? Type1017 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerDeleteTopicResponse? Type1018 { get; set; }
+        public global::Novu.TopicsControllerUpdateTopicResponse? Type1018 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerListTopicSubscriptionsResponse? Type1019 { get; set; }
+        public global::Novu.TopicsControllerDeleteTopicResponse? Type1019 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerCreateTopicSubscriptionsResponse? Type1020 { get; set; }
+        public global::Novu.TopicsControllerListTopicSubscriptionsResponse? Type1020 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerGetTopicSubscriptionResponse? Type1021 { get; set; }
+        public global::Novu.TopicsControllerCreateTopicSubscriptionsResponse? Type1021 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.TopicsControllerUpdateTopicSubscriptionResponse? Type1022 { get; set; }
+        public global::Novu.TopicsControllerGetTopicSubscriptionResponse? Type1022 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentVariablesControllerListEnvironmentVariablesResponse? Type1023 { get; set; }
+        public global::Novu.TopicsControllerUpdateTopicSubscriptionResponse? Type1023 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.EnvironmentVariableResponseDto>? Type1024 { get; set; }
+        public global::Novu.EnvironmentVariablesControllerListEnvironmentVariablesResponse? Type1024 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentVariablesControllerCreateEnvironmentVariableResponse? Type1025 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.EnvironmentVariableResponseDto>? Type1025 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentVariablesControllerGetEnvironmentVariableUsageResponse? Type1026 { get; set; }
+        public global::Novu.EnvironmentVariablesControllerCreateEnvironmentVariableResponse? Type1026 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentVariablesControllerGetEnvironmentVariableResponse? Type1027 { get; set; }
+        public global::Novu.EnvironmentVariablesControllerGetEnvironmentVariableUsageResponse? Type1027 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentVariablesControllerUpdateEnvironmentVariableResponse? Type1028 { get; set; }
+        public global::Novu.EnvironmentVariablesControllerGetEnvironmentVariableResponse? Type1028 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerCreateResponse? Type1029 { get; set; }
+        public global::Novu.EnvironmentVariablesControllerUpdateEnvironmentVariableResponse? Type1029 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerSearchWorkflowsResponse? Type1030 { get; set; }
+        public global::Novu.WorkflowControllerCreateResponse? Type1030 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerSyncResponse? Type1031 { get; set; }
+        public global::Novu.WorkflowControllerSearchWorkflowsResponse? Type1031 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerUpdateResponse? Type1032 { get; set; }
+        public global::Novu.WorkflowControllerSyncResponse? Type1032 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerGetWorkflowResponse? Type1033 { get; set; }
+        public global::Novu.WorkflowControllerUpdateResponse? Type1033 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerPatchWorkflowResponse? Type1034 { get; set; }
+        public global::Novu.WorkflowControllerGetWorkflowResponse? Type1034 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerGeneratePreviewResponse? Type1035 { get; set; }
+        public global::Novu.WorkflowControllerPatchWorkflowResponse? Type1035 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.WorkflowControllerGetWorkflowStepDataResponse? Type1036 { get; set; }
+        public global::Novu.WorkflowControllerGeneratePreviewResponse? Type1036 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentsControllerGetEnvironmentTagsResponse? Type1037 { get; set; }
+        public global::Novu.WorkflowControllerGetWorkflowStepDataResponse? Type1037 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.GetEnvironmentTagsDto>? Type1038 { get; set; }
+        public global::Novu.EnvironmentsControllerGetEnvironmentTagsResponse? Type1038 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentsControllerPublishEnvironmentResponse? Type1039 { get; set; }
+        public global::System.Collections.Generic.IList<global::Novu.GetEnvironmentTagsDto>? Type1039 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.EnvironmentsControllerDiffEnvironmentResponse? Type1040 { get; set; }
+        public global::Novu.EnvironmentsControllerPublishEnvironmentResponse? Type1040 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerListChannelConnectionsResponse? Type1041 { get; set; }
+        public global::Novu.EnvironmentsControllerDiffEnvironmentResponse? Type1041 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerCreateChannelConnectionResponse? Type1042 { get; set; }
+        public global::Novu.ChannelConnectionsControllerListChannelConnectionsResponse? Type1042 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerGetChannelConnectionByIdentifierResponse? Type1043 { get; set; }
+        public global::Novu.ChannelConnectionsControllerCreateChannelConnectionResponse? Type1043 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelConnectionsControllerUpdateChannelConnectionResponse? Type1044 { get; set; }
+        public global::Novu.ChannelConnectionsControllerGetChannelConnectionByIdentifierResponse? Type1044 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelEndpointsControllerListChannelEndpointsResponse? Type1045 { get; set; }
+        public global::Novu.ChannelConnectionsControllerUpdateChannelConnectionResponse? Type1045 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelEndpointsControllerCreateChannelEndpointResponse? Type1046 { get; set; }
+        public global::Novu.ChannelEndpointsControllerListChannelEndpointsResponse? Type1046 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelEndpointsControllerGetChannelEndpointResponse? Type1047 { get; set; }
+        public global::Novu.ChannelEndpointsControllerCreateChannelEndpointResponse? Type1047 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Novu.ChannelEndpointsControllerUpdateChannelEndpointResponse? Type1048 { get; set; }
+        public global::Novu.ChannelEndpointsControllerGetChannelEndpointResponse? Type1048 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Novu.WebhookResultDto>? Type1049 { get; set; }
+        public global::Novu.ChannelEndpointsControllerUpdateChannelEndpointResponse? Type1049 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Novu.WebhookResultDto>? Type1050 { get; set; }
 
         /// <summary>
         ///

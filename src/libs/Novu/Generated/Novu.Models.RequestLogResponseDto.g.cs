@@ -71,6 +71,12 @@ namespace Novu
         public object? TransactionId { get; set; }
 
         /// <summary>
+        /// Last 4 characters of the secret key that made the request; null for other requests
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("apiKeyLast4")]
+        public string? ApiKeyLast4 { get; set; }
+
+        /// <summary>
         /// Client IP address
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("ip")]
@@ -134,7 +140,7 @@ namespace Novu
         public required double DurationMs { get; set; }
 
         /// <summary>
-        /// Origin of the request: 'http' for API triggers or 'inbound_email' for inbound mail
+        /// Origin of the request: 'http' for API requests or 'inbound_email' for inbound mail
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("source")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Novu.JsonConverters.RequestLogResponseDtoSourceJsonConverter))]
@@ -202,10 +208,13 @@ namespace Novu
         /// Request duration in milliseconds
         /// </param>
         /// <param name="source">
-        /// Origin of the request: 'http' for API triggers or 'inbound_email' for inbound mail
+        /// Origin of the request: 'http' for API requests or 'inbound_email' for inbound mail
         /// </param>
         /// <param name="transactionId">
         /// Transaction identifier
+        /// </param>
+        /// <param name="apiKeyLast4">
+        /// Last 4 characters of the secret key that made the request; null for other requests
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -229,7 +238,8 @@ namespace Novu
             string authType,
             double durationMs,
             global::Novu.RequestLogResponseDtoSource source,
-            object? transactionId)
+            object? transactionId,
+            string? apiKeyLast4)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
@@ -240,6 +250,7 @@ namespace Novu
             this.Path = path ?? throw new global::System.ArgumentNullException(nameof(path));
             this.Hostname = hostname ?? throw new global::System.ArgumentNullException(nameof(hostname));
             this.TransactionId = transactionId;
+            this.ApiKeyLast4 = apiKeyLast4;
             this.Ip = ip ?? throw new global::System.ArgumentNullException(nameof(ip));
             this.UserAgent = userAgent ?? throw new global::System.ArgumentNullException(nameof(userAgent));
             this.RequestBody = requestBody ?? throw new global::System.ArgumentNullException(nameof(requestBody));

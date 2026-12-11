@@ -5014,7 +5014,45 @@
             "description": "Filter by URL pattern",
             "schema": {
               "maxLength": 500,
-              "pattern": "^[a-zA-Z0-9\\-._~:/?#[\\]@!$&\"()*+,;=%]*$",
+              "type": "string"
+            }
+          },
+          {
+            "name": "endpoint",
+            "required": false,
+            "in": "query",
+            "description": "Filter by endpoint: requests whose URL pattern contains this text, e.g. `/v1/events`",
+            "schema": {
+              "maxLength": 500,
+              "type": "string"
+            }
+          },
+          {
+            "name": "method",
+            "required": false,
+            "in": "query",
+            "description": "Filter by HTTP method",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          },
+          {
+            "name": "apiKeyLast4",
+            "required": false,
+            "in": "query",
+            "description": "Filter by the last 4 characters of the secret key that made the request",
+            "schema": {
+              "minLength": 4,
+              "maxLength": 4,
+              "pattern": "^[a-zA-Z0-9]{4}$",
+              "example": "c4f2",
               "type": "string"
             }
           },
@@ -5043,7 +5081,7 @@
             "name": "source",
             "required": false,
             "in": "query",
-            "description": "Filter by request origin: 'http' for API triggers or 'inbound_email' for inbound mail",
+            "description": "Filter by request origin: 'http' for API requests or 'inbound_email' for inbound mail",
             "schema": {
               "type": "string",
               "enum": [
@@ -74861,6 +74899,11 @@
             "nullable": true,
             "description": "Transaction identifier"
           },
+          "apiKeyLast4": {
+            "type": "string",
+            "nullable": true,
+            "description": "Last 4 characters of the secret key that made the request; null for other requests"
+          },
           "ip": {
             "type": "string",
             "description": "Client IP address"
@@ -74903,7 +74946,7 @@
               "inbound_email"
             ],
             "type": "string",
-            "description": "Origin of the request: 'http' for API triggers or 'inbound_email' for inbound mail"
+            "description": "Origin of the request: 'http' for API requests or 'inbound_email' for inbound mail"
           }
         },
         "required": [
@@ -74915,6 +74958,7 @@
           "statusCode",
           "path",
           "hostname",
+          "apiKeyLast4",
           "ip",
           "userAgent",
           "requestBody",

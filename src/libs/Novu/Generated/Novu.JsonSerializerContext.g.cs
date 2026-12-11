@@ -941,6 +941,7 @@ namespace Novu
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.TranslationControllerUploadMasterJsonEndpointRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Novu.ChannelTypeEnum>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetLogsMethod), TypeInfoPropertyName = "ActivityControllerGetLogsMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetLogsSource), TypeInfoPropertyName = "ActivityControllerGetLogsSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Novu.ActivityControllerGetWorkflowRunsStatuse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetWorkflowRunsStatuse), TypeInfoPropertyName = "ActivityControllerGetWorkflowRunsStatuse2")]
@@ -1018,7 +1019,6 @@ namespace Novu
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.IntegrationsControllerLinkChannelEndpointResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.IntegrationsControllerConfigureIntegrationWebhookResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.IntegrationsControllerCreateIntegrationMobileLinkResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ContextsControllerCreateContextResponse))]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1037,6 +1037,7 @@ namespace Novu
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.OneOf<global::Novu.SlackChannelEndpointDto, global::Novu.SlackUserEndpointDto, global::Novu.WebhookEndpointDto, global::Novu.PhoneEndpointDto, global::Novu.MsTeamsChannelEndpointDto, global::Novu.MsTeamsUserEndpointDto, global::Novu.TelegramChatEndpointDto, global::Novu.WebexRoomEndpointDto, global::Novu.WebexPersonEndpointDto, global::Novu.LineUserEndpointDto, global::Novu.PagerDutyServiceEndpointDto, global::Novu.OpsgenieIntegrationEndpointDto, global::Novu.GrafanaOnCallIntegrationEndpointDto, global::Novu.ToolWebhookEndpointDto>?), TypeInfoPropertyName = "ToolWebhookEndpointDto_c8c997b666659e86")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.OneOf<global::Novu.SlackChannelEndpointDto, global::Novu.SlackUserEndpointDto, global::Novu.WebhookEndpointDto, global::Novu.PhoneEndpointDto, global::Novu.WebexRoomEndpointDto, global::Novu.WebexPersonEndpointDto, global::Novu.ToolWebhookEndpointDto>?), TypeInfoPropertyName = "ToolWebhookEndpointDto_0421199e9dafb346")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.LayoutResponseDto>), TypeInfoPropertyName = "ListLayoutResponseDto_System_Collections_Generic_List_global_Novu_LayoutResponseDto")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ContextsControllerCreateContextResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ContextsControllerListContextsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ContextsControllerUpdateContextResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ContextsControllerGetContextResponse))]
@@ -1390,6 +1391,7 @@ namespace Novu
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ChannelEndpointsControllerCreateChannelEndpointRequest?), TypeInfoPropertyName = "NullableChannelEndpointsControllerCreateChannelEndpointRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ChannelEndpointsControllerCreateChannelEndpointRequestDiscriminatorType?), TypeInfoPropertyName = "NullableChannelEndpointsControllerCreateChannelEndpointRequestDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.TranslationControllerUploadTranslationFilesRequestResourceType?), TypeInfoPropertyName = "NullableTranslationControllerUploadTranslationFilesRequestResourceType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetLogsMethod?), TypeInfoPropertyName = "NullableActivityControllerGetLogsMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetLogsSource?), TypeInfoPropertyName = "NullableActivityControllerGetLogsSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetWorkflowRunsStatuse?), TypeInfoPropertyName = "NullableActivityControllerGetWorkflowRunsStatuse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.ActivityControllerGetWorkflowRunsSeverityItem?), TypeInfoPropertyName = "NullableActivityControllerGetWorkflowRunsSeverityItem2")]
@@ -1527,8 +1529,6 @@ namespace Novu
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.WorkflowWebhookTriggerVariableDto>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.WorkflowWebhookSubscriberVariableDto>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.WorkflowWebhookReservedVariableDto>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.PersistedWorkflowStepWebhookDto>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.WorkflowWebhookTriggerDto>))]
     internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1547,6 +1547,8 @@ namespace Novu
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.OneOf<global::Novu.SlackChannelEndpointDto, global::Novu.SlackUserEndpointDto, global::Novu.WebhookEndpointDto, global::Novu.PhoneEndpointDto, global::Novu.MsTeamsChannelEndpointDto, global::Novu.MsTeamsUserEndpointDto, global::Novu.TelegramChatEndpointDto, global::Novu.WebexRoomEndpointDto, global::Novu.WebexPersonEndpointDto, global::Novu.LineUserEndpointDto, global::Novu.PagerDutyServiceEndpointDto, global::Novu.OpsgenieIntegrationEndpointDto, global::Novu.GrafanaOnCallIntegrationEndpointDto, global::Novu.ToolWebhookEndpointDto>?), TypeInfoPropertyName = "ToolWebhookEndpointDto_c8c997b666659e86")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Novu.OneOf<global::Novu.SlackChannelEndpointDto, global::Novu.SlackUserEndpointDto, global::Novu.WebhookEndpointDto, global::Novu.PhoneEndpointDto, global::Novu.WebexRoomEndpointDto, global::Novu.WebexPersonEndpointDto, global::Novu.ToolWebhookEndpointDto>?), TypeInfoPropertyName = "ToolWebhookEndpointDto_0421199e9dafb346")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.LayoutResponseDto>), TypeInfoPropertyName = "ListLayoutResponseDto_System_Collections_Generic_List_global_Novu_LayoutResponseDto")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.PersistedWorkflowStepWebhookDto>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.WorkflowWebhookTriggerDto>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.PreferenceWebhookTimeRangeDto>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.InboundEmailWebhookAddressDto>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Novu.InboundEmailWebhookAttachmentDto>))]
@@ -2576,6 +2578,10 @@ namespace Novu
                     || typeToConvert == typeof(global::Novu.TranslationControllerUploadTranslationFilesRequestResourceType)
 
                     || typeToConvert == typeof(global::Novu.TranslationControllerUploadTranslationFilesRequestResourceType?)
+
+                    || typeToConvert == typeof(global::Novu.ActivityControllerGetLogsMethod)
+
+                    || typeToConvert == typeof(global::Novu.ActivityControllerGetLogsMethod?)
 
                     || typeToConvert == typeof(global::Novu.ActivityControllerGetLogsSource)
 
@@ -4868,6 +4874,16 @@ namespace Novu
                 if (typeToConvert == typeof(global::Novu.TranslationControllerUploadTranslationFilesRequestResourceType?))
                 {
                     return new global::Novu.JsonConverters.TranslationControllerUploadTranslationFilesRequestResourceTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Novu.ActivityControllerGetLogsMethod))
+                {
+                    return new global::Novu.JsonConverters.ActivityControllerGetLogsMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Novu.ActivityControllerGetLogsMethod?))
+                {
+                    return new global::Novu.JsonConverters.ActivityControllerGetLogsMethodNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Novu.ActivityControllerGetLogsSource))
