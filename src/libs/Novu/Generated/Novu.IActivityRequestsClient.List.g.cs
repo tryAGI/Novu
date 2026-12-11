@@ -14,6 +14,11 @@ namespace Novu
         /// Example: [200, 404, 500]
         /// </param>
         /// <param name="urlPattern"></param>
+        /// <param name="endpoint"></param>
+        /// <param name="method"></param>
+        /// <param name="apiKeyLast4">
+        /// Example: c4f2
+        /// </param>
         /// <param name="transactionId"></param>
         /// <param name="createdGte">
         /// Example: 1640995200000L
@@ -27,6 +32,9 @@ namespace Novu
             double? limit = default,
             global::System.Collections.Generic.IList<double>? statusCodes = default,
             string? urlPattern = default,
+            string? endpoint = default,
+            global::Novu.ActivityControllerGetLogsMethod? method = default,
+            string? apiKeyLast4 = default,
             string? transactionId = default,
             double? createdGte = default,
             global::Novu.ActivityControllerGetLogsSource? source = default,
@@ -42,6 +50,11 @@ namespace Novu
         /// Example: [200, 404, 500]
         /// </param>
         /// <param name="urlPattern"></param>
+        /// <param name="endpoint"></param>
+        /// <param name="method"></param>
+        /// <param name="apiKeyLast4">
+        /// Example: c4f2
+        /// </param>
         /// <param name="transactionId"></param>
         /// <param name="createdGte">
         /// Example: 1640995200000L
@@ -55,6 +68,9 @@ namespace Novu
             double? limit = default,
             global::System.Collections.Generic.IList<double>? statusCodes = default,
             string? urlPattern = default,
+            string? endpoint = default,
+            global::Novu.ActivityControllerGetLogsMethod? method = default,
+            string? apiKeyLast4 = default,
             string? transactionId = default,
             double? createdGte = default,
             global::Novu.ActivityControllerGetLogsSource? source = default,

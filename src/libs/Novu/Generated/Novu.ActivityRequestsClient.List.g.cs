@@ -44,6 +44,9 @@ namespace Novu
             ref double? limit,
             global::System.Collections.Generic.IList<double>? statusCodes,
             ref string? urlPattern,
+            ref string? endpoint,
+            ref global::Novu.ActivityControllerGetLogsMethod? method,
+            ref string? apiKeyLast4,
             ref string? transactionId,
             ref double? createdGte,
             ref global::Novu.ActivityControllerGetLogsSource? source);
@@ -54,6 +57,9 @@ namespace Novu
             double? limit,
             global::System.Collections.Generic.IList<double>? statusCodes,
             string? urlPattern,
+            string? endpoint,
+            global::Novu.ActivityControllerGetLogsMethod? method,
+            string? apiKeyLast4,
             string? transactionId,
             double? createdGte,
             global::Novu.ActivityControllerGetLogsSource? source);
@@ -76,6 +82,11 @@ namespace Novu
         /// Example: [200, 404, 500]
         /// </param>
         /// <param name="urlPattern"></param>
+        /// <param name="endpoint"></param>
+        /// <param name="method"></param>
+        /// <param name="apiKeyLast4">
+        /// Example: c4f2
+        /// </param>
         /// <param name="transactionId"></param>
         /// <param name="createdGte">
         /// Example: 1640995200000L
@@ -89,6 +100,9 @@ namespace Novu
             double? limit = default,
             global::System.Collections.Generic.IList<double>? statusCodes = default,
             string? urlPattern = default,
+            string? endpoint = default,
+            global::Novu.ActivityControllerGetLogsMethod? method = default,
+            string? apiKeyLast4 = default,
             string? transactionId = default,
             double? createdGte = default,
             global::Novu.ActivityControllerGetLogsSource? source = default,
@@ -100,6 +114,9 @@ namespace Novu
                 limit: limit,
                 statusCodes: statusCodes,
                 urlPattern: urlPattern,
+                endpoint: endpoint,
+                method: method,
+                apiKeyLast4: apiKeyLast4,
                 transactionId: transactionId,
                 createdGte: createdGte,
                 source: source,
@@ -119,6 +136,11 @@ namespace Novu
         /// Example: [200, 404, 500]
         /// </param>
         /// <param name="urlPattern"></param>
+        /// <param name="endpoint"></param>
+        /// <param name="method"></param>
+        /// <param name="apiKeyLast4">
+        /// Example: c4f2
+        /// </param>
         /// <param name="transactionId"></param>
         /// <param name="createdGte">
         /// Example: 1640995200000L
@@ -132,6 +154,9 @@ namespace Novu
             double? limit = default,
             global::System.Collections.Generic.IList<double>? statusCodes = default,
             string? urlPattern = default,
+            string? endpoint = default,
+            global::Novu.ActivityControllerGetLogsMethod? method = default,
+            string? apiKeyLast4 = default,
             string? transactionId = default,
             double? createdGte = default,
             global::Novu.ActivityControllerGetLogsSource? source = default,
@@ -146,6 +171,9 @@ namespace Novu
                 limit: ref limit,
                 statusCodes: statusCodes,
                 urlPattern: ref urlPattern,
+                endpoint: ref endpoint,
+                method: ref method,
+                apiKeyLast4: ref apiKeyLast4,
                 transactionId: ref transactionId,
                 createdGte: ref createdGte,
                 source: ref source);
@@ -183,6 +211,9 @@ namespace Novu
                                 .AddOptionalParameter("limit", limit?.ToString())
                                 .AddOptionalParameter("statusCodes", statusCodes, selector: static x => x.ToString() ?? throw new global::System.InvalidOperationException("A required query parameter returned null from ToString()."), delimiter: ",", explode: true)
                                 .AddOptionalParameter("urlPattern", urlPattern)
+                                .AddOptionalParameter("endpoint", endpoint)
+                                .AddOptionalParameter("method", method?.ToValueString())
+                                .AddOptionalParameter("apiKeyLast4", apiKeyLast4)
                                 .AddOptionalParameter("transactionId", transactionId)
                                 .AddOptionalParameter("createdGte", createdGte?.ToString())
                                 .AddOptionalParameter("source", source?.ToValueString())
@@ -214,6 +245,9 @@ namespace Novu
                     limit: limit,
                     statusCodes: statusCodes,
                     urlPattern: urlPattern,
+                    endpoint: endpoint,
+                    method: method,
+                    apiKeyLast4: apiKeyLast4,
                     transactionId: transactionId,
                     createdGte: createdGte,
                     source: source);
