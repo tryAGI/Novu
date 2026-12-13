@@ -72913,6 +72913,11 @@
             "format": "date-time",
             "type": "string",
             "description": "When the environment started requiring signed subscriber tokens"
+          },
+          "lockedAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "When the environment was locked to signed subscriber tokens: a Production environment created with them required. Members cannot turn it off."
           }
         },
         "required": [
