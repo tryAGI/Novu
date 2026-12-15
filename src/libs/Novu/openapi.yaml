@@ -77997,6 +77997,23 @@
           }
         }
       },
+      "IntegrationVerificationErrorDto": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "What the provider said when it rejected the saved credentials."
+          },
+          "checkedAt": {
+            "type": "string",
+            "description": "When the check ran, as an ISO 8601 date."
+          }
+        },
+        "required": [
+          "message",
+          "checkedAt"
+        ]
+      },
       "IntegrationResponseDto": {
         "type": "object",
         "properties": {
@@ -78101,6 +78118,14 @@
                 "acme"
               ]
             }
+          },
+          "verificationError": {
+            "description": "Set when the last connection test of the saved credentials was rejected by the provider. Removed once a later test passes or the credentials change.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/IntegrationVerificationErrorDto"
+              }
+            ]
           }
         },
         "required": [
