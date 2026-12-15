@@ -126,6 +126,12 @@ namespace Novu
         public object? Rules { get; set; }
 
         /// <summary>
+        /// Set when the last connection test of the saved credentials was rejected by the provider. Removed once a later test passes or the credentials change.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("verificationError")]
+        public global::Novu.IntegrationVerificationErrorDto? VerificationError { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -183,6 +189,9 @@ namespace Novu
         /// JSONLogic used at send time to select this integration. Takes precedence over `conditions`.<br/>
         /// Example: {"==":[{"var":"context.tenant.id"},"acme"]}
         /// </param>
+        /// <param name="verificationError">
+        /// Set when the last connection test of the saved credentials was rejected by the provider. Removed once a later test passes or the credentials change.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -202,7 +211,8 @@ namespace Novu
             global::Novu.ConfigurationsDto? configurations,
             string? deletedAt,
             string? deletedBy,
-            object? rules)
+            object? rules,
+            global::Novu.IntegrationVerificationErrorDto? verificationError)
         {
             this.Id = id;
             this.EnvironmentId = environmentId ?? throw new global::System.ArgumentNullException(nameof(environmentId));
@@ -220,6 +230,7 @@ namespace Novu
             this.DeletedBy = deletedBy;
             this.Primary = primary;
             this.Rules = rules;
+            this.VerificationError = verificationError;
         }
 
         /// <summary>
