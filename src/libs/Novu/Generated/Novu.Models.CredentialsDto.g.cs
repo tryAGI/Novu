@@ -34,7 +34,7 @@ namespace Novu
         public global::Novu.CredentialsDtoHmacSecretKeyEncoding? HmacSecretKeyEncoding { get; set; }
 
         /// <summary>
-        /// Twilio: `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used.
+        /// Twilio: `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used. Amazon SES: `smtp` sends through SES SMTP with `user` and `password` (SMTP credentials) at `host`, or at the region's SES SMTP endpoint. When omitted, `apiKey` and `secretKey` (IAM access key) are used.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("authMethod")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Novu.JsonConverters.CredentialsDtoAuthMethodJsonConverter))]
@@ -380,7 +380,7 @@ namespace Novu
         /// Email webhook: how `secretKey` is interpreted when signing webhook calls. `text` signs with the raw UTF-8 bytes; `base64`/`hex` decode it to binary first (e.g. for AWS KMS).
         /// </param>
         /// <param name="authMethod">
-        /// Twilio: `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used.
+        /// Twilio: `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used. Amazon SES: `smtp` sends through SES SMTP with `user` and `password` (SMTP credentials) at `host`, or at the region's SES SMTP endpoint. When omitted, `apiKey` and `secretKey` (IAM access key) are used.
         /// </param>
         /// <param name="domain"></param>
         /// <param name="password"></param>

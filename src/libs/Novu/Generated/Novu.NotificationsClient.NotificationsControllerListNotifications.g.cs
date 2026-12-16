@@ -45,7 +45,7 @@ namespace Novu
             global::System.Collections.Generic.IList<string>? emails,
             ref string? search,
             global::System.Collections.Generic.IList<string>? subscriberIds,
-            global::System.Collections.Generic.IList<string>? severity,
+            global::System.Collections.Generic.IList<global::Novu.NotificationsControllerListNotificationsSeverityItem>? severity,
             ref double? page,
             ref double? limit,
             ref string? transactionId,
@@ -62,7 +62,7 @@ namespace Novu
             global::System.Collections.Generic.IList<string>? emails,
             string? search,
             global::System.Collections.Generic.IList<string>? subscriberIds,
-            global::System.Collections.Generic.IList<string>? severity,
+            global::System.Collections.Generic.IList<global::Novu.NotificationsControllerListNotificationsSeverityItem>? severity,
             double? page,
             double? limit,
             string? transactionId,
@@ -114,7 +114,7 @@ namespace Novu
             global::System.Collections.Generic.IList<string>? emails = default,
             string? search = default,
             global::System.Collections.Generic.IList<string>? subscriberIds = default,
-            global::System.Collections.Generic.IList<string>? severity = default,
+            global::System.Collections.Generic.IList<global::Novu.NotificationsControllerListNotificationsSeverityItem>? severity = default,
             double? page = default,
             double? limit = default,
             string? transactionId = default,
@@ -181,7 +181,7 @@ namespace Novu
             global::System.Collections.Generic.IList<string>? emails = default,
             string? search = default,
             global::System.Collections.Generic.IList<string>? subscriberIds = default,
-            global::System.Collections.Generic.IList<string>? severity = default,
+            global::System.Collections.Generic.IList<global::Novu.NotificationsControllerListNotificationsSeverityItem>? severity = default,
             double? page = default,
             double? limit = default,
             string? transactionId = default,
@@ -246,7 +246,7 @@ namespace Novu
                                 .AddOptionalParameter("emails", emails, delimiter: ",", explode: true)
                                 .AddOptionalParameter("search", search)
                                 .AddOptionalParameter("subscriberIds", subscriberIds, delimiter: ",", explode: true)
-                                .AddOptionalParameter("severity", severity, delimiter: ",", explode: true)
+                                .AddOptionalParameter("severity", severity, selector: static x => x.ToValueString(), delimiter: ",", explode: true)
                                 .AddOptionalParameter("page", page?.ToString())
                                 .AddOptionalParameter("limit", limit?.ToString())
                                 .AddOptionalParameter("transactionId", transactionId)

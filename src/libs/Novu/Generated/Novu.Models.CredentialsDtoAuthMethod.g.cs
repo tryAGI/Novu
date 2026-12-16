@@ -4,14 +4,18 @@
 namespace Novu
 {
     /// <summary>
-    /// Twilio: `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used.
+    /// Twilio: `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used. Amazon SES: `smtp` sends through SES SMTP with `user` and `password` (SMTP credentials) at `host`, or at the region's SES SMTP endpoint. When omitted, `apiKey` and `secretKey` (IAM access key) are used.
     /// </summary>
     public enum CredentialsDtoAuthMethod
     {
         /// <summary>
-        /// `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used.
+        /// `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used. Amazon SES: `smtp` sends through SES SMTP with `user` and `password` (SMTP credentials) at `host`, or at the region's SES SMTP endpoint. When omitted, `apiKey` and `secretKey` (IAM access key) are used.
         /// </summary>
         ApiKey,
+        /// <summary>
+        /// `apiKey` authenticates with `apiKey` (API Key SID) and `secretKey` (API Key Secret) on behalf of `accountSid`. When omitted, `token` (Auth Token) is used. Amazon SES: `smtp` sends through SES SMTP with `user` and `password` (SMTP credentials) at `host`, or at the region's SES SMTP endpoint. When omitted, `apiKey` and `secretKey` (IAM access key) are used.
+        /// </summary>
+        Smtp,
     }
 
     /// <summary>
@@ -27,6 +31,7 @@ namespace Novu
             return value switch
             {
                 CredentialsDtoAuthMethod.ApiKey => "apiKey",
+                CredentialsDtoAuthMethod.Smtp => "smtp",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -38,6 +43,7 @@ namespace Novu
             return value switch
             {
                 "apiKey" => CredentialsDtoAuthMethod.ApiKey,
+                "smtp" => CredentialsDtoAuthMethod.Smtp,
                 _ => null,
             };
         }
