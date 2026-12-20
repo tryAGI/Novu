@@ -46,7 +46,7 @@ namespace Novu
         public global::Novu.AgentBehaviorDtoReplyPolicy? ReplyPolicy { get; set; }
 
         /// <summary>
-        /// Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab, which Slack Marketplace review requires to respond). Markdown. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off.
+        /// Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab). Sent as Slack mrkdwn. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("welcomeMessage")]
         public string? WelcomeMessage { get; set; }
@@ -80,7 +80,7 @@ namespace Novu
         /// Default Value: auto_reply
         /// </param>
         /// <param name="welcomeMessage">
-        /// Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab, which Slack Marketplace review requires to respond). Markdown. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off.
+        /// Message sent the first time someone opens the agent on a channel that reports it (today: the Slack Messages tab). Sent as Slack mrkdwn. Omit to keep the current value. Unset (or set to an empty string to go back to it) sends a default built from the agent name. Set to null to turn it off.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
