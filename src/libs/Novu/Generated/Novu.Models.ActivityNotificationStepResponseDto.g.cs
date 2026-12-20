@@ -79,6 +79,12 @@ namespace Novu
         public string? Name { get; set; }
 
         /// <summary>
+        /// The step identifier within its workflow, e.g. email-step
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("stepId")]
+        public string? StepId { get; set; }
+
+        /// <summary>
         /// The unique identifier for the parent step
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("_parentId")]
@@ -126,6 +132,9 @@ namespace Novu
         /// <param name="name">
         /// The name of the step
         /// </param>
+        /// <param name="stepId">
+        /// The step identifier within its workflow, e.g. email-step
+        /// </param>
         /// <param name="parentId">
         /// The unique identifier for the parent step
         /// </param>
@@ -144,6 +153,7 @@ namespace Novu
             global::Novu.MessageTemplateDto? template,
             global::System.Collections.Generic.IList<global::Novu.ActivityNotificationStepResponseDto>? variants,
             string? name,
+            string? stepId,
             string? parentId)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
@@ -157,6 +167,7 @@ namespace Novu
             this.Variants = variants;
             this.TemplateId = templateId ?? throw new global::System.ArgumentNullException(nameof(templateId));
             this.Name = name;
+            this.StepId = stepId;
             this.ParentId = parentId;
         }
 
