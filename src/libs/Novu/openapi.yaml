@@ -73627,6 +73627,62 @@
           "topicKey"
         ]
       },
+      "RedactionFilteredFieldDto": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Path of the value Filter replaced, from the root of the item.",
+            "example": "payload.otp"
+          },
+          "word": {
+            "type": "string",
+            "description": "The sensitive field entry the key matched.",
+            "example": "otp"
+          }
+        },
+        "required": [
+          "path",
+          "word"
+        ]
+      },
+      "RedactionNoteDto": {
+        "type": "object",
+        "properties": {
+          "hidden": {
+            "description": "Paths of the single values hidden from your role, which read \"••••••\". Keys and array indexes are joined with dots.",
+            "example": [
+              "subscriber.email"
+            ],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "wholeBlocks": {
+            "description": "Paths of the objects hidden from your role whole: every value inside reads \"••••••\", the keys stay.",
+            "example": [
+              "payload"
+            ],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "filtered": {
+            "description": "Values replaced before Novu kept them, because their key matched a sensitive field.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RedactionFilteredFieldDto"
+            }
+          }
+        },
+        "required": [
+          "hidden",
+          "wholeBlocks",
+          "filtered"
+        ]
+      },
       "ActivityNotificationResponseDto": {
         "type": "object",
         "properties": {
@@ -73748,6 +73804,14 @@
             "items": {
               "type": "string"
             }
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -73875,6 +73939,14 @@
             ],
             "type": "string",
             "description": "Origin of the request: 'http' for API requests or 'inbound_email' for inbound mail"
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered. A filtered path starts at the field holding the value: `requestBody.payload.otp` and `responseBody.errors.otp.messages.0` inside the JSON bodies, `url.params.inviteToken` for a route parameter and `url.query.token` for a query parameter of `url`, by its decoded name. A body cut at 50 KB is no longer JSON, so its values are not listed.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -74021,6 +74093,14 @@
             "items": {
               "$ref": "#/components/schemas/TraceResponseDto"
             }
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -77610,6 +77690,14 @@
           "updatedAt": {
             "type": "string",
             "description": "The timestamp indicating when the subscriber was last updated, in ISO 8601 format."
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -77789,8 +77877,8 @@
         "properties": {
           "payload": {
             "type": "object",
-            "description": "Payload of the action result",
-            "additionalProperties": true
+            "additionalProperties": true,
+            "description": "Payload of the action result"
           },
           "type": {
             "description": "Type of button for the action result",
@@ -77874,8 +77962,8 @@
         "properties": {
           "data": {
             "type": "string",
-            "description": "The data associated with the actor, can be null if not applicable.",
             "nullable": true,
+            "description": "The data associated with the actor, can be null if not applicable.",
             "example": null
           },
           "type": {
@@ -78116,6 +78204,14 @@
             "items": {
               "type": "string"
             }
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -78936,6 +79032,14 @@
             "items": {
               "type": "string"
             }
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -80012,6 +80116,14 @@
             "items": {
               "$ref": "#/components/schemas/SubscriptionPreferenceDto"
             }
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -80469,6 +80581,14 @@
             "allOf": [
               {
                 "$ref": "#/components/schemas/SeverityLevelEnum"
+              }
+            ]
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
               }
             ]
           }
@@ -81541,6 +81661,14 @@
             "type": "string",
             "description": "The last update date of the subscription",
             "example": "2025-04-24T05:40:21Z"
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -81922,6 +82050,14 @@
             "type": "string",
             "description": "The last update date of the subscription",
             "example": "2025-04-24T05:40:21Z"
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -87998,6 +88134,14 @@
           "updatedAt": {
             "type": "string",
             "description": "The timestamp indicating when the channel endpoint was last updated, in ISO 8601 format."
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [
@@ -89819,6 +89963,14 @@
           "updatedAt": {
             "type": "string",
             "description": "The timestamp indicating when the channel endpoint was last updated, in ISO 8601 format."
+          },
+          "redaction": {
+            "description": "Present when values were hidden or filtered.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/RedactionNoteDto"
+              }
+            ]
           }
         },
         "required": [

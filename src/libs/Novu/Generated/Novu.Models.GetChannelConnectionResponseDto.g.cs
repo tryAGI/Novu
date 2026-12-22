@@ -85,6 +85,12 @@ namespace Novu
         public required string UpdatedAt { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -123,6 +129,9 @@ namespace Novu
         /// The subscriber ID to which the channel connection is linked<br/>
         /// Example: subscriber-123
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -136,7 +145,8 @@ namespace Novu
             global::Novu.GetChannelConnectionResponseDtoChannel? channel,
             global::Novu.GetChannelConnectionResponseDtoProviderId? providerId,
             string? integrationIdentifier,
-            string? subscriberId)
+            string? subscriberId,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Identifier = identifier ?? throw new global::System.ArgumentNullException(nameof(identifier));
             this.Channel = channel;
@@ -148,6 +158,7 @@ namespace Novu
             this.Auth = auth ?? throw new global::System.ArgumentNullException(nameof(auth));
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
             this.UpdatedAt = updatedAt ?? throw new global::System.ArgumentNullException(nameof(updatedAt));
+            this.Redaction = redaction;
         }
 
         /// <summary>

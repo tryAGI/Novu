@@ -148,6 +148,12 @@ namespace Novu
         public required global::Novu.RequestLogResponseDtoSource Source { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered. A filtered path starts at the field holding the value: `requestBody.payload.otp` and `responseBody.errors.otp.messages.0` inside the JSON bodies, `url.params.inviteToken` for a route parameter and `url.query.token` for a query parameter of `url`, by its decoded name. A body cut at 50 KB is no longer JSON, so its values are not listed.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -216,6 +222,9 @@ namespace Novu
         /// <param name="apiKeyLast4">
         /// Last 4 characters of the secret key that made the request; null for other requests
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered. A filtered path starts at the field holding the value: `requestBody.payload.otp` and `responseBody.errors.otp.messages.0` inside the JSON bodies, `url.params.inviteToken` for a route parameter and `url.query.token` for a query parameter of `url`, by its decoded name. A body cut at 50 KB is no longer JSON, so its values are not listed.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -239,7 +248,8 @@ namespace Novu
             double durationMs,
             global::Novu.RequestLogResponseDtoSource source,
             object? transactionId,
-            string? apiKeyLast4)
+            string? apiKeyLast4,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
@@ -261,6 +271,7 @@ namespace Novu
             this.AuthType = authType ?? throw new global::System.ArgumentNullException(nameof(authType));
             this.DurationMs = durationMs;
             this.Source = source;
+            this.Redaction = redaction;
         }
 
         /// <summary>

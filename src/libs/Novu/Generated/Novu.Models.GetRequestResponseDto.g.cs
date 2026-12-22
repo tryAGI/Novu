@@ -23,6 +23,12 @@ namespace Novu
         public required global::System.Collections.Generic.IList<global::Novu.TraceResponseDto> Traces { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -37,15 +43,20 @@ namespace Novu
         /// <param name="traces">
         /// Associated traces
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GetRequestResponseDto(
             global::Novu.RequestLogResponseDto request,
-            global::System.Collections.Generic.IList<global::Novu.TraceResponseDto> traces)
+            global::System.Collections.Generic.IList<global::Novu.TraceResponseDto> traces,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Request = request ?? throw new global::System.ArgumentNullException(nameof(request));
             this.Traces = traces ?? throw new global::System.ArgumentNullException(nameof(traces));
+            this.Redaction = redaction;
         }
 
         /// <summary>
