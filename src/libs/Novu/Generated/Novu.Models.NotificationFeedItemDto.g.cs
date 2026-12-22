@@ -250,6 +250,12 @@ namespace Novu
         public global::System.Collections.Generic.IList<string>? Tags { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -370,6 +376,9 @@ namespace Novu
         /// Tags associated with the workflow that triggered the notification.<br/>
         /// Example: [tag1, tag2]
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -402,7 +411,8 @@ namespace Novu
             object? payload,
             object? data,
             object? overrides,
-            global::System.Collections.Generic.IList<string>? tags)
+            global::System.Collections.Generic.IList<string>? tags,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.TemplateId = templateId ?? throw new global::System.ArgumentNullException(nameof(templateId));
@@ -433,6 +443,7 @@ namespace Novu
             this.Data = data;
             this.Overrides = overrides;
             this.Tags = tags;
+            this.Redaction = redaction;
         }
 
         /// <summary>

@@ -64,6 +64,12 @@ namespace Novu
         public global::System.Collections.Generic.IList<global::Novu.SubscriptionPreferenceDto>? Preferences { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -97,6 +103,9 @@ namespace Novu
         /// <param name="preferences">
         /// The preferences for workflows in this subscription
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -107,7 +116,8 @@ namespace Novu
             global::Novu.TopicResponseDto topic,
             global::Novu.SubscriberDto subscriber,
             global::System.Collections.Generic.IList<string>? contextKeys,
-            global::System.Collections.Generic.IList<global::Novu.SubscriptionPreferenceDto>? preferences)
+            global::System.Collections.Generic.IList<global::Novu.SubscriptionPreferenceDto>? preferences,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Identifier = identifier ?? throw new global::System.ArgumentNullException(nameof(identifier));
@@ -116,6 +126,7 @@ namespace Novu
             this.Subscriber = subscriber ?? throw new global::System.ArgumentNullException(nameof(subscriber));
             this.ContextKeys = contextKeys;
             this.Preferences = preferences;
+            this.Redaction = redaction;
         }
 
         /// <summary>

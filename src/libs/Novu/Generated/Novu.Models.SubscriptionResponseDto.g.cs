@@ -79,6 +79,12 @@ namespace Novu
         public required string UpdatedAt { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -120,6 +126,9 @@ namespace Novu
         /// Context keys that scope this subscription (e.g., tenant:org-a, project:proj-123)<br/>
         /// Example: [tenant:org-a, project:proj-123]
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -132,7 +141,8 @@ namespace Novu
             string? name,
             global::Novu.SubscriberDto? subscriber,
             global::System.Collections.Generic.IList<global::Novu.SubscriptionPreferenceDto>? preferences,
-            global::System.Collections.Generic.IList<string>? contextKeys)
+            global::System.Collections.Generic.IList<string>? contextKeys,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Identifier = identifier;
@@ -143,6 +153,7 @@ namespace Novu
             this.ContextKeys = contextKeys;
             this.CreatedAt = createdAt ?? throw new global::System.ArgumentNullException(nameof(createdAt));
             this.UpdatedAt = updatedAt ?? throw new global::System.ArgumentNullException(nameof(updatedAt));
+            this.Redaction = redaction;
         }
 
         /// <summary>

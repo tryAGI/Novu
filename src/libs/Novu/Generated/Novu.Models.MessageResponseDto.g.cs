@@ -235,6 +235,12 @@ namespace Novu
         public global::System.Collections.Generic.IList<string>? ContextKeys { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -349,6 +355,9 @@ namespace Novu
         /// Context (single or multi) in which the message was sent<br/>
         /// Example: [tenant:org-123, region:us-east-1]
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -387,7 +396,8 @@ namespace Novu
             string? errorText,
             object? payload,
             object? overrides,
-            global::System.Collections.Generic.IList<string>? contextKeys)
+            global::System.Collections.Generic.IList<string>? contextKeys,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Id = id;
             this.TemplateId = templateId;
@@ -424,6 +434,7 @@ namespace Novu
             this.Payload = payload;
             this.Overrides = overrides;
             this.ContextKeys = contextKeys;
+            this.Redaction = redaction;
         }
 
         /// <summary>

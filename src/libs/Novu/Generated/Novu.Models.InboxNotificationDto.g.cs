@@ -166,6 +166,12 @@ namespace Novu
         public required global::Novu.SeverityLevelEnum Severity { get; set; }
 
         /// <summary>
+        /// Present when values were hidden or filtered.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("redaction")]
+        public global::Novu.RedactionNoteDto? Redaction { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -246,6 +252,9 @@ namespace Novu
         /// <param name="workflow">
         /// Workflow associated with the notification
         /// </param>
+        /// <param name="redaction">
+        /// Present when values were hidden or filtered.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -273,7 +282,8 @@ namespace Novu
             global::System.Collections.Generic.IList<string>? tags,
             object? data,
             global::Novu.RedirectDto? redirect,
-            global::Novu.NotificationWorkflowDto? workflow)
+            global::Novu.NotificationWorkflowDto? workflow,
+            global::Novu.RedactionNoteDto? redaction)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.TransactionId = transactionId ?? throw new global::System.ArgumentNullException(nameof(transactionId));
@@ -299,6 +309,7 @@ namespace Novu
             this.Redirect = redirect;
             this.Workflow = workflow;
             this.Severity = severity;
+            this.Redaction = redaction;
         }
 
         /// <summary>
