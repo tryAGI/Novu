@@ -64,7 +64,7 @@ namespace Novu
         public required global::Novu.WorkspaceDto Workspace { get; set; }
 
         /// <summary>
-        ///
+        /// The connection auth. `accessToken` is returned in full to a secret key. Dashboard members who can manage integrations get it masked to its first and last characters; other members, OAuth apps and keyless environments get a run of "•" alone, and so does every caller for a connection to Novu’s demo Slack app. Send a masked value back on update to keep the stored auth.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("auth")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -107,7 +107,9 @@ namespace Novu
         /// Example: [tenant:org-123, region:us-east-1]
         /// </param>
         /// <param name="workspace"></param>
-        /// <param name="auth"></param>
+        /// <param name="auth">
+        /// The connection auth. `accessToken` is returned in full to a secret key. Dashboard members who can manage integrations get it masked to its first and last characters; other members, OAuth apps and keyless environments get a run of "•" alone, and so does every caller for a connection to Novu’s demo Slack app. Send a masked value back on update to keep the stored auth.
+        /// </param>
         /// <param name="createdAt">
         /// The timestamp indicating when the channel endpoint was created, in ISO 8601 format.
         /// </param>
